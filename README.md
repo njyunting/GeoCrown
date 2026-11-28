@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/repository-banner-geodiverse.webp" width="100%" alt="Geographically Diverse Forest Annotation Dataset repository banner">
+<img src="assets/readme/repository-banner-geodiverse.webp" width="100%" alt="GeoCrown: A Geographically Hierarchical Forest Annotation Dataset from High-Resolution Satellite RGB Imagery">
 
 **English** | [中文](README.zh-CN.md)
 
@@ -121,13 +121,13 @@ The crown images are split **by source scene** into training, validation and tes
 
 <div align="center">
 
-<img src="assets/readme/geographic-distribution.png" width="100%" alt="Geographic sampling distribution and annotation statistics">
+<img src="assets/readme/geographic-distribution.png" width="100%" alt="World map of annotation sites and estimated forest annotation difficulty, with a latitude profile and three charts by vegetation type">
 
 </div>
 
 The dataset covers **19 countries**: Angola, Australia, Austria, Brazil, Canada, China, Denmark, Finland, Germany, India, Italy, Japan, Lebanon, Russia, Spain, Sweden, Switzerland, Ukraine and the United States. It includes coniferous, broad-leaved, mixed and planted forests, with sparse trees, scattered canopy patches and dense continuous canopy, as well as trees in farmland, cities and surrounding areas.
 
-Triangles, stars and circles mark scene locations for canopy masks, treetop points and individual crowns, respectively. The charts below the map show canopy annotation scene area, treetop point counts and individual crown counts by forest and vegetation type.
+Darker green indicates higher estimated annotation difficulty. Blue triangles, magenta stars and red circles mark sampling sites for canopy masks, treetop points and individual crowns, respectively. The curve on the right shows how difficulty varies with latitude, and the percentages give each latitude band’s share of the samples. The charts below show canopy mask scene area, treetop counts and individual crown counts by vegetation type.
 
 ### Image sources and pixel size
 

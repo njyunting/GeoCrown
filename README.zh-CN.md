@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/repository-banner-geodiverse.webp" width="100%" alt="地理多样性森林标注数据集横幅">
+<img src="assets/readme/repository-banner-geodiverse.webp" width="100%" alt="GeoCrown：基于高分辨率卫星 RGB 影像的地理分层森林标注数据集">
 
 [English](README.md) | **中文**
 
@@ -121,13 +121,13 @@
 
 <div align="center">
 
-<img src="assets/readme/geographic-distribution.png" width="100%" alt="采样地理分布与标注统计">
+<img src="assets/readme/geographic-distribution.png" width="100%" alt="全球标注位置与森林标注难度估计图，附纬度分布曲线和按植被类型统计的三类标注图表">
 
 </div>
 
 数据来自 **19 个国家**：安哥拉、澳大利亚、奥地利、巴西、加拿大、中国、丹麦、芬兰、德国、印度、意大利、日本、黎巴嫩、俄罗斯、西班牙、瑞典、瑞士、乌克兰和美国。影像涵盖针叶林、阔叶林、混交林和人工林，包括树木稀疏、冠层分散和冠层密集连片的场景，以及农田、城市和城郊的树木。
 
-图中的三角形、星形和圆形分别表示冠层掩膜、树顶点和单木树冠的场景位置。地图下方的柱状图按森林和植被类型，分别统计冠层标注场景的面积、树顶点数量和单木树冠数量。
+地图上的绿色越深，表示预估的标注难度越高。蓝色三角形、品红色星形和红色圆点分别标出冠层掩膜、树顶点和单木树冠的采样位置。右侧曲线显示标注难度随纬度的变化，百分比表示各纬度带的样本占比。下方三幅柱状图按植被类型分别展示冠层掩膜场景的面积、树顶点数量和单木树冠数量。
 
 ### 影像来源与像素大小
 
