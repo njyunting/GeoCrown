@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/repository-banner-geodiverse.webp" width="100%" alt="GeoCrown: A Geographically Hierarchical Forest Annotation Dataset from High-Resolution Satellite RGB Imagery">
+<img src="assets/readme/geocrown-title-banner.webp" width="100%" alt="GeoCrown: A Geographically Hierarchical Forest Annotation Dataset from High-Resolution Satellite RGB Imagery">
 
 **English** | [中文](README.zh-CN.md)
 
@@ -121,7 +121,7 @@ The crown images are split **by source scene** into training, validation and tes
 
 <div align="center">
 
-<img src="assets/readme/geographic-distribution.png" width="100%" alt="World map of annotation sites and estimated forest annotation difficulty, with a latitude profile and three charts by vegetation type">
+<img src="assets/readme/geocrown-sampling-difficulty-map.png" width="100%" alt="World map of annotation sites and estimated forest annotation difficulty, with a latitude profile and three charts by vegetation type">
 
 </div>
 

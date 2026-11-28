@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/repository-banner-geodiverse.webp" width="100%" alt="GeoCrown：基于高分辨率卫星 RGB 影像的地理分层森林标注数据集">
+<img src="assets/readme/geocrown-title-banner.webp" width="100%" alt="GeoCrown：基于高分辨率卫星 RGB 影像的地理分层森林标注数据集">
 
 [English](README.md) | **中文**
 
@@ -121,7 +121,7 @@
 
 <div align="center">
 
-<img src="assets/readme/geographic-distribution.png" width="100%" alt="全球标注位置与森林标注难度估计图，附纬度分布曲线和按植被类型统计的三类标注图表">
+<img src="assets/readme/geocrown-sampling-difficulty-map.png" width="100%" alt="全球标注位置与森林标注难度估计图，附纬度分布曲线和按植被类型统计的三类标注图表">
 
 </div>
 
