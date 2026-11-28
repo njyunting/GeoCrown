@@ -39,24 +39,6 @@
 | **树顶点** | **30 个 SVG 文件、1,648,847 个点；120 km²** | 每个场景 2 km × 2 km | SVG 矢量标记 |
 | **单木树冠多边形** | **5,061 幅 RGB 影像、299,906 条树冠标注** | 每幅影像 512 × 512 像素 | PNG/JPEG 影像与 COCO JSON 标注 |
 
-### 影像与标注示例
-
-<table>
-  <tr>
-    <td width="33.33%" align="center">
-      <img src="assets/readme/canopy-region-example.webp" width="100%" alt="森林场景 RGB 原始影像"><br><b>01 · RGB 影像</b><br><sub>原始场景</sub>
-    </td>
-    <td width="33.33%" align="center">
-      <img src="assets/readme/treetop-points-example.webp" width="100%" alt="同一场景中的红色树顶点标记"><br><b>02 · 树顶点</b><br><sub>单株树冠顶点</sub>
-    </td>
-    <td width="33.33%" align="center">
-      <img src="assets/readme/crown-polygons-example.webp" width="100%" alt="同一场景中的彩色单木树冠轮廓"><br><b>03 · 树冠多边形</b><br><sub>单个树冠的边界</sub>
-    </td>
-  </tr>
-</table>
-
-从左到右依次为原始影像、用红点标记的树冠顶点，以及逐株勾画的树冠轮廓。
-
 ## 标注演示
 
 <table>
@@ -128,6 +110,14 @@
 数据来自 **19 个国家**：安哥拉、澳大利亚、奥地利、巴西、加拿大、中国、丹麦、芬兰、德国、印度、意大利、日本、黎巴嫩、俄罗斯、西班牙、瑞典、瑞士、乌克兰和美国。影像涵盖针叶林、阔叶林、混交林和人工林，包括树木稀疏、冠层分散和冠层密集连片的场景，以及农田、城市和城郊的树木。
 
 地图上的绿色越深，表示预估的标注难度越高。蓝色三角形、品红色星形和红色圆点分别标出冠层掩膜、树顶点和单木树冠的采样位置。右侧曲线显示标注难度随纬度的变化，百分比表示各纬度带的样本占比。下方三幅柱状图按植被类型分别展示冠层掩膜场景的面积、树顶点数量和单木树冠数量。
+
+<div align="center">
+
+<img src="assets/readme/geocrown-annotation-difficulty-examples.jpg" width="100%" alt="12 幅卫星影像分三行展示冠层掩膜、树顶点和单木树冠轮廓，每行的标注难度从左到右递增">
+
+</div>
+
+**图 2　三类森林标注示例。** 三行依次展示森林冠层掩膜（a–d）、树顶点（e–h）和单木树冠多边形（i–l）。每行从左到右由易到难，小图上方的数字是标注难度评分。
 
 ### 影像来源与像素大小
 

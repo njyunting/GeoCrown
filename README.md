@@ -39,24 +39,6 @@ Forests differ across regions in crown shape, density, background and imaging co
 | **Treetop points** | **1,648,847 points in 30 SVG files; 120 km²** | 2 km × 2 km per scene | SVG vector markers opened by Inkscape 1.0 software. |
 | **Individual tree crown polygons** | **299,906 annotations in 5,061 RGB images** | 512 × 512 pixels per image | PNG/JPEG images and COCO JSON annotations |
 
-### Image and annotation examples
-
-<table>
-  <tr>
-    <td width="33.33%" align="center">
-      <img src="assets/readme/canopy-region-example.webp" width="100%" alt="Source RGB forest scene"><br><b>01 · RGB image</b><br><sub>Source scene</sub>
-    </td>
-    <td width="33.33%" align="center">
-      <img src="assets/readme/treetop-points-example.webp" width="100%" alt="Red treetop markers in the same scene"><br><b>02 · Treetop points</b><br><sub>Individual crown apices</sub>
-    </td>
-    <td width="33.33%" align="center">
-      <img src="assets/readme/crown-polygons-example.webp" width="100%" alt="Coloured crown outlines in the same scene"><br><b>03 · Crown polygons</b><br><sub>Individual crown boundaries</sub>
-    </td>
-  </tr>
-</table>
-
-From left to right: the source image, crown apices marked with red dots, and the outlines of individual tree crowns.
-
 ## Annotation demos
 
 <table>
@@ -128,6 +110,14 @@ The crown images are split **by source scene** into training, validation and tes
 The dataset covers **19 countries**: Angola, Australia, Austria, Brazil, Canada, China, Denmark, Finland, Germany, India, Italy, Japan, Lebanon, Russia, Spain, Sweden, Switzerland, Ukraine and the United States. It includes coniferous, broad-leaved, mixed and planted forests, with sparse trees, scattered canopy patches and dense continuous canopy, as well as trees in farmland, cities and surrounding areas.
 
 Darker green indicates higher estimated annotation difficulty. Blue triangles, magenta stars and red circles mark sampling sites for canopy masks, treetop points and individual crowns, respectively. The curve on the right shows how difficulty varies with latitude, and the percentages give each latitude band’s share of the samples. The charts below show canopy mask scene area, treetop counts and individual crown counts by vegetation type.
+
+<div align="center">
+
+<img src="assets/readme/geocrown-annotation-difficulty-examples.jpg" width="100%" alt="Twelve satellite image patches showing canopy masks, treetop points and individual crown outlines at increasing annotation difficulty">
+
+</div>
+
+**Fig. 2. Examples of the three annotation types.** The rows show forest canopy masks (a–d), treetop points (e–h) and individual tree crown polygons (i–l). Each row runs from easiest to hardest, with the difficulty score above each image.
 
 ### Image sources and pixel size
 
