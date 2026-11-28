@@ -117,7 +117,7 @@ Darker green indicates higher estimated annotation difficulty. Blue triangles, m
 
 </div>
 
-**Fig. 2. Examples of the three annotation types.** The rows show forest canopy masks (a–d), treetop points (e–h) and individual tree crown polygons (i–l). Each row runs from easiest to hardest, with the difficulty score above each image.
+**Examples of the three annotation types.** The rows show forest canopy masks (a–d), treetop points (e–h) and individual tree crown polygons (i–l). Each row runs from easiest to hardest, with the difficulty score above each image.
 
 ### Image sources and pixel size
 
